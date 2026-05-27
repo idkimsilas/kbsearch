@@ -1,0 +1,7 @@
+[workspace]
+resolver = "3"
+members = [
+    "source/kb-shared",
+    "source/kb-search",
+    "source/kbmng"
+]
